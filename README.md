@@ -234,7 +234,7 @@ Additional examples are provided in the `examples/plugins` folder.
 Work is in progress...
 
 ---
-## Version history
+## Version history.
 #### v0.9.720
 - PR #211 https://github.com/e2002/yoradio/pull/211
 - fix packets lost in HLS-TS
